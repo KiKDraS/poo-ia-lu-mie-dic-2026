@@ -1,0 +1,16 @@
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/Saludo/bin/Debug/net11.0/Saludo
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/Saludo/bin/Debug/net11.0/Saludo.deps.json
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/Saludo/bin/Debug/net11.0/Saludo.runtimeconfig.json
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/Saludo/bin/Debug/net11.0/Saludo.runtimeconfig.dev.json
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/Saludo/bin/Debug/net11.0/Saludo.dll
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/Saludo/bin/Debug/net11.0/Saludo.pdb
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/Saludo/obj/Debug/net11.0/Saludo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/Saludo/obj/Debug/net11.0/Saludo.AssemblyInfoInputs.cache
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/Saludo/obj/Debug/net11.0/Saludo.AssemblyInfo.cs
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/Saludo/obj/Debug/net11.0/Saludo.csproj.CoreCompileInputs.cache
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/Saludo/obj/Debug/net11.0/Saludo.dll
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/Saludo/obj/Debug/net11.0/refint/Saludo.dll
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/Saludo/obj/Debug/net11.0/Saludo.pdb
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/Saludo/obj/Debug/net11.0/Saludo.genruntimeconfig.cache
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/Saludo/obj/Debug/net11.0/ref/Saludo.dll
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/Saludo/obj/Debug/net11.0/Saludo.csproj.Up2Date

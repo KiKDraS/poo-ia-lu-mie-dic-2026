@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POO en JavaScript</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            background: #f5f7fa;
+            color: #1f2937;
+        }
+
+        h1 {
+            color: #1e40af;
+        }
+
+        h2 {
+            color: #374151;
+            border-bottom: 2px solid #cbd5e1;
+            padding-bottom: .25rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 1rem 1.5rem;
+            margin: 1rem 0;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, .08);
+        }
+
+        #output p {
+            font-family: "Consolas", "Monaco", monospace;
+            background: #0f172a;
+            color: #a5f3fc;
+            padding: .5rem .75rem;
+            border-radius: 6px;
+            margin: .4rem 0;
+        }
+
+        .pillar {
+            margin: .2rem 0;
+        }
+
+        code {
+            background: #e2e8f0;
+            padding: .1rem .35rem;
+            border-radius: 4px;
+            font-size: .9em;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Programación Orientada a Objetos (JS)</h1>
+
+    <div class="card">
+        <h2>4 Pilares</h2>
+        <p class="pillar"><strong>Abstracción</strong> — Pensar qué capacidades debe tener una Clase.</p>
+        <p class="pillar"><strong>Herencia</strong> — Reutilizar código evitando repeticiones.</p>
+        <p class="pillar"><strong>Encapsulamiento</strong> — Una Clase no permite modificaciones externas directas.</p>
+        <p class="pillar"><strong>Polimorfismo</strong> — Un mismo método hace cosas distintas según la Clase.</p>
+    </div>
+
+    <div class="card">
+        <h2>Salida del Programa</h2>
+        <div id="output"></div>
+    </div>
+
+    <script>
+        /* ============================================================
+           Abstracciones del Programa === POO
+           ============================================================ */
+
+        /*
+            Clase: Modelo sobre el que se crean los Objetos.
+            - Atributos (variables) -> ¿Qué tiene?
+            - Métodos (funciones)   -> ¿Qué puede hacer?
+            En JS usamos campos privados (#) para simular "private".
+        */
+        class Persona {
+            // Atributos privados (equivale a "private" en C#)
+            #nombre;
+            #dni;
+
+            // Constructor (equivale al constructor primario de C#)
+            constructor(dni, nombre) {
+                this.#dni = dni;
+                this.#nombre = nombre;
+            }
+
+            // ===== Getters / Setters (Encapsulamiento) =====
+
+            // Permito que otra persona me pregunte mi nombre
+            getNombre() {
+                return this.#nombre;
+            }
+
+            // Permito que otra persona me dé un nombre
+            setNombre(nombre) {
+                this.#nombre = nombre;
+            }
+
+            // Permito consultar mi DNI (solo lectura)
+            getDni() {
+                return this.#dni;
+            }
+
+            // ===== Métodos (Acciones de la Clase) =====
+
+            correr() {
+                log(`🏃 ${this.#nombre} está corriendo...`);
+            }
+
+            // Método que las subclases pueden sobrescribir (Polimorfismo)
+            presentarse() {
+                return `Hola, soy ${this.#nombre} (DNI: ${this.#dni})`;
+            }
+        }
+
+        /*
+            Herencia: Administrativo ES-UNA Persona + tiene un Legajo.
+            En JS: extends + super()
+        */
+        class Administrativo extends Persona {
+            #legajo;
+
+            constructor(dni, nombre, legajo) {
+                super(dni, nombre);      // llama al constructor de Persona
+                this.#legajo = legajo;
+            }
+
+            getLegajo() {
+                return this.#legajo;
+            }
+
+            // Polimorfismo: misma firma que Persona, distinto comportamiento
+            presentarse() {
+                return `${super.presentarse()} — Legajo: ${this.#legajo}`;
+            }
+        }
+
+        /*
+            Herencia: Alumno ES-UNA Persona (no agrega nada nuevo)
+        */
+        class Alumno extends Persona {
+            constructor(dni, nombre) {
+                super(dni, nombre);
+            }
+
+            presentarse() {
+                return `${super.presentarse()} — Soy Alumno 🎓`;
+            }
+        }
+
+        /* ============================================================
+           Ejecución del Programa === Lugar donde se usan/crean Objetos
+           ============================================================ */
+        function Main() {
+            log("=== Creación de Objetos ===");
+
+            // new -> palabra reservada para crear una instancia de Clase
+            const objPersona = new Persona(123456789, "Pepe");
+            const objPersona1 = new Persona(987654321, "Pepa");
+
+            log(`El nombre de objPersona  es: ${objPersona.getNombre()}`);
+            log(`El nombre de objPersona1 es: ${objPersona1.getNombre()}`);
+
+            objPersona.correr();
+
+            log("");
+            log("=== Herencia ===");
+
+            const administrativo = new Administrativo(123456, "Pepín", 123);
+            log(administrativo.presentarse());
+
+            const alumno = new Alumno(555555, "Juancito");
+            log(alumno.presentarse());
+
+            log("");
+            log("=== Polimorfismo (mismo método, distinto resultado) ===");
+            const personas = [objPersona, administrativo, alumno];
+            personas.forEach(p => log("→ " + p.presentarse()));
+
+            log("");
+            log("=== Encapsulamiento ===");
+            // Si intentáramos: objPersona.#nombre  ->  SyntaxError ❌
+            // El campo privado solo puede tocarse desde dentro de la Clase.
+            // Para leerlo desde fuera usamos getNombre():
+            log(`Acceso vía getter: ${objPersona.getNombre()}`);
+
+            // Para modificarlo, usamos setNombre():
+            objPersona.setNombre("Pepe Actualizado");
+            log(`Tras setNombre(): ${objPersona.getNombre()}`);
+
+            log("");
+            log("✅ Programa ejecutado correctamente.");
+        }
+
+        /* ---------- Utilidad para mostrar en pantalla y consola ---------- */
+        const output = document.getElementById("output");
+        function log(mensaje) {
+            console.log(mensaje);
+            const p = document.createElement("p");
+            p.textContent = mensaje === "" ? " " : mensaje;
+            output.appendChild(p);
+        }
+
+        // Punto de entrada
+        Main();
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,16 @@
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/POO/obj/Debug/net11.0/POO.GeneratedMSBuildEditorConfig.editorconfig
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/POO/obj/Debug/net11.0/POO.AssemblyInfoInputs.cache
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/POO/obj/Debug/net11.0/POO.AssemblyInfo.cs
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/POO/obj/Debug/net11.0/POO.csproj.CoreCompileInputs.cache
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/POO/bin/Debug/net11.0/POO
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/POO/bin/Debug/net11.0/POO.deps.json
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/POO/bin/Debug/net11.0/POO.runtimeconfig.json
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/POO/bin/Debug/net11.0/POO.runtimeconfig.dev.json
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/POO/bin/Debug/net11.0/POO.dll
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/POO/bin/Debug/net11.0/POO.pdb
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/POO/obj/Debug/net11.0/POO.dll
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/POO/obj/Debug/net11.0/refint/POO.dll
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/POO/obj/Debug/net11.0/POO.pdb
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/POO/obj/Debug/net11.0/POO.genruntimeconfig.cache
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/POO/obj/Debug/net11.0/ref/POO.dll
+/Users/anahi/Documents/poo-ia-lu-mie/clase-03/POO/obj/Debug/net11.0/POO.csproj.Up2Date
