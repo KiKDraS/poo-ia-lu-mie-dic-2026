@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/anahi/Documents/poo-ia-lu-mie-dic-2026/clase-03/Saludo/Saludo.csproj",
+      "projectUniqueName": "/Users/anahi/Documents/EIT/clases/poo-ia-lu-mie-dic-2026/clase-03/Saludo/Saludo.csproj",
       "projectName": "Saludo",
-      "projectPath": "/Users/anahi/Documents/poo-ia-lu-mie-dic-2026/clase-03/Saludo/Saludo.csproj",
+      "projectPath": "/Users/anahi/Documents/EIT/clases/poo-ia-lu-mie-dic-2026/clase-03/Saludo/Saludo.csproj",
       "packagesPath": "/Users/anahi/.nuget/packages/",
-      "outputPath": "/Users/anahi/Documents/poo-ia-lu-mie-dic-2026/clase-03/Saludo/obj/",
+      "outputPath": "/Users/anahi/Documents/EIT/clases/poo-ia-lu-mie-dic-2026/clase-03/Saludo/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/anahi/.nuget/NuGet/NuGet.Config"
@@ -67,7 +67,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/11.0.100/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/11.0.101/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.Extensions.Caching.Abstractions": "(,11.0.32767]",
