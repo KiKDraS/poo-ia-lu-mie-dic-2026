@@ -1,0 +1,17 @@
+/Users/anahi/Documents/EIT/clases/poo-ia-lu-mie-dic-2026/clase-04/CSharp/bin/Debug/net11.0/CSharp
+/Users/anahi/Documents/EIT/clases/poo-ia-lu-mie-dic-2026/clase-04/CSharp/bin/Debug/net11.0/CSharp.deps.json
+/Users/anahi/Documents/EIT/clases/poo-ia-lu-mie-dic-2026/clase-04/CSharp/bin/Debug/net11.0/CSharp.runtimeconfig.json
+/Users/anahi/Documents/EIT/clases/poo-ia-lu-mie-dic-2026/clase-04/CSharp/bin/Debug/net11.0/CSharp.runtimeconfig.dev.json
+/Users/anahi/Documents/EIT/clases/poo-ia-lu-mie-dic-2026/clase-04/CSharp/bin/Debug/net11.0/CSharp.dll
+/Users/anahi/Documents/EIT/clases/poo-ia-lu-mie-dic-2026/clase-04/CSharp/bin/Debug/net11.0/CSharp.pdb
+/Users/anahi/Documents/EIT/clases/poo-ia-lu-mie-dic-2026/clase-04/CSharp/obj/Debug/net11.0/CSharp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/anahi/Documents/EIT/clases/poo-ia-lu-mie-dic-2026/clase-04/CSharp/obj/Debug/net11.0/CSharp.AssemblyInfoInputs.cache
+/Users/anahi/Documents/EIT/clases/poo-ia-lu-mie-dic-2026/clase-04/CSharp/obj/Debug/net11.0/CSharp.AssemblyInfo.cs
+/Users/anahi/Documents/EIT/clases/poo-ia-lu-mie-dic-2026/clase-04/CSharp/obj/Debug/net11.0/CSharp.csproj.CoreCompileInputs.cache
+/Users/anahi/Documents/EIT/clases/poo-ia-lu-mie-dic-2026/clase-04/CSharp/obj/Debug/net11.0/CSharp.sourcelink.json
+/Users/anahi/Documents/EIT/clases/poo-ia-lu-mie-dic-2026/clase-04/CSharp/obj/Debug/net11.0/CSharp.dll
+/Users/anahi/Documents/EIT/clases/poo-ia-lu-mie-dic-2026/clase-04/CSharp/obj/Debug/net11.0/refint/CSharp.dll
+/Users/anahi/Documents/EIT/clases/poo-ia-lu-mie-dic-2026/clase-04/CSharp/obj/Debug/net11.0/CSharp.pdb
+/Users/anahi/Documents/EIT/clases/poo-ia-lu-mie-dic-2026/clase-04/CSharp/obj/Debug/net11.0/CSharp.genruntimeconfig.cache
+/Users/anahi/Documents/EIT/clases/poo-ia-lu-mie-dic-2026/clase-04/CSharp/obj/Debug/net11.0/ref/CSharp.dll
+/Users/anahi/Documents/EIT/clases/poo-ia-lu-mie-dic-2026/clase-04/CSharp/obj/Debug/net11.0/CSharp.csproj.Up2Date

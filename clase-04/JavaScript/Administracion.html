@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administración - POO en JavaScript</title>
+</head>
+
+<body>
+    <h1>Administración POO en JavaScript</h1>
+    <p>Abre la consola del navegador (<strong>F12</strong> o <strong>Ctrl + Shift + I</strong> &rarr; pestaña
+        <em>Consola</em>) para ver la ejecución del programa.
+    </p>
+
+    <script>
+        /*
+            ==============================================================================
+            Abstracciones del Programa === POO => Planos del modelo
+            ==============================================================================
+        */
+
+        class Persona {
+            // En JS moderno (ES2022+), '#' define atributos estrictamente privados.
+            // '_' se usa por convención para indicar atributos 'protected'.
+            #nombre;
+            _dni;
+
+            constructor(dni, nombre) {
+                // JavaScript no tiene la palabra clave 'abstract'. Se simula verificando
+                // con 'new.target' para impedir instanciar Persona directamente.
+                if (new.target === Persona) {
+                    throw new Error("No se puede instanciar la clase abstracta Persona directamente.");
+                }
+                this.#nombre = nombre;
+                this._dni = dni;
+            }
+
+            getNombre() {
+                return this.#nombre;
+            }
+
+            // JS no tiene sobrecarga de métodos tradicional; se usa un parámetro opcional.
+            correr(velocidad = null) {
+                if (velocidad === null) {
+                    console.log("Soy una persona corriendo");
+                } else {
+                    console.log(`Soy una persona corriendo de forma: ${velocidad}`);
+                }
+            }
+
+            // Simulación de método abstracto
+            mostrarFicha() {
+                throw new Error("El método abstracto 'mostrarFicha()' debe ser implementado por la subclase.");
+            }
+        }
+
+        class Pago {
+            #fecha;
+            #monto;
+
+            constructor(fecha, monto) {
+                this.#fecha = fecha;
+                this.#monto = monto;
+            }
+
+            getMonto() {
+                return this.#monto;
+            }
+
+            getFecha() {
+                return this.#fecha;
+            }
+        }
+
+        class Alumno extends Persona {
+            #pagos = [];
+            _cuotaBase = 1000;
+
+            // La sobrecarga de constructores se resuelve con un parámetro opcional (pago = null)
+            constructor(dni, nombre, pago = null) {
+                super(dni, nombre);
+                if (pago !== null) {
+                    this.pagarCuota(pago);
+                }
+            }
+
+            pagarCuota(pago) {
+                this.#pagos.push(pago);
+            }
+
+            calcularCuota() {
+                return this._cuotaBase;
+            }
+
+            mostrarFicha() {
+                console.log(`[Alumno Regular] ${this.getNombre()} | DNI: ${this._dni} | Total a abonar: $${this.calcularCuota().toFixed(2)}`);
+            }
+        }
+
+        class AlumnoBecado extends Alumno {
+            #porcentajeBeca;
+
+            constructor(dni, nombre, porcentajeBeca) {
+                // Simulación de clase 'sealed' / 'final' para impedir herencia posterior
+                if (new.target !== AlumnoBecado) {
+                    throw new Error("La clase AlumnoBecado es sellada (final) y no puede ser heredada.");
+                }
+                super(dni, nombre);
+                this.#porcentajeBeca = porcentajeBeca;
+            }
+
+            calcularCuota() {
+                return this._cuotaBase * (1 - this.#porcentajeBeca);
+            }
+
+            mostrarFicha() {
+                console.log(
+                    `[Alumno Becado (${(this.#porcentajeBeca * 100).toFixed(0)}%)] ` +
+                    `${this.getNombre()} | DNI: ${this._dni} | Total a abonar: $${this.calcularCuota().toFixed(2)}`
+                );
+            }
+        }
+
+        class Administrativo extends Persona {
+            #legajo;
+            #alumnos = [];
+
+            constructor(dni, nombre, legajo) {
+                super(dni, nombre);
+                this.#legajo = legajo;
+            }
+
+            inscribirAlumno(alumno) {
+                this.#alumnos.push(alumno);
+            }
+
+            mostrarAlumnosInscriptos() {
+                console.log(`Alumnos inscriptos por: ${this.getNombre()}`);
+                this.#alumnos.forEach(alumno => {
+                    alumno.getNombre();
+                    // Si deseas ver las fichas de los alumnos en la consola, descomenta la siguiente línea:
+                    // alumno.mostrarFicha();
+                });
+            }
+
+            mostrarFicha() {
+                console.log(`[Administrativo] ${this.getNombre()} | DNI: ${this._dni} | Legajo: #${this.#legajo}`);
+            }
+        }
+
+        /*
+            ==============================================================================
+            Ejecución del Programa === Lugar en el que se usan/crean los Objetos
+            ==============================================================================
+        */
+
+        const administrativo = new Administrativo(123456, "Pepin", 123);
+
+        const alumno = new Alumno(123456789, "Juan Pérez");
+        const alumnoBecado = new AlumnoBecado(456123789, "María Gómez", 0.5);
+
+        administrativo.inscribirAlumno(alumno);
+        administrativo.inscribirAlumno(alumnoBecado);
+
+        administrativo.mostrarAlumnosInscriptos();
+
+        // const objPersona = new Persona(123456, "Pepin", 123);
+    </script>
+</body>
+
+</html>
